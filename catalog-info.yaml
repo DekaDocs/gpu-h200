@@ -1,0 +1,26 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: Gpu-h200
+  description: techdoc untuk gpu h200
+  
+  tags:
+  
+    - {{ tag }}
+  
+    - {{ tag }}
+  
+    - {{ tag }}
+  
+    - {{ tag }}
+  
+  
+  annotations:
+    backstage.io/techdocs-ref: dir:.
+    github.com/project-slug: DekaDocs/gpu-h200
+spec:
+  type: documentation
+  lifecycle: production
+  owner: user:default/wahyudi.pudjilintasarta.co.id
+  
+  
